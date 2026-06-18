@@ -1,0 +1,11 @@
+{
+    "Users": [
+        {
+            "Path": "/",
+            "UserName": "Harish",
+            "UserId": "AIDAT6H37IBVP7OIQVY4T",
+            "Arn": "arn:aws:iam::271111372906:user/Harish",
+            "CreateDate": "2026-06-17T12:05:49+00:00"
+        }
+    ]
+}
